@@ -2,6 +2,7 @@
 generated: '2026-10-28'
 method: searched
 source: https://aws.amazon.com/transcribe/pricing/
+name: Amazon Transcribe API Plans
 sources:
 - https://aws.amazon.com/transcribe/pricing/
 provenance:
@@ -69,7 +70,7 @@ rate_limit_statements:
 - Usage is billed in one-second increments, with no minimum applied.
 - Usage is billed in one-second increments, with a minimum per request charge of 15 seconds.
 x-canonical:
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - hybrid

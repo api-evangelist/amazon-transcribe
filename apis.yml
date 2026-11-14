@@ -1,7 +1,8 @@
 name: Amazon Transcribe
-description: >-
-  Amazon Transcribe is a speech-to-text service that uses machine learning models to convert audio to text, supporting
-  real-time streaming and batch transcription with automatic speech recognition (ASR).
+
+description: Amazon Transcribe is a speech-to-text service that uses machine learning models to convert audio to text, supporting real-time streaming
+  and batch transcription with automatic speech recognition (ASR).
+
 deliveryModel:
   model: saas
   open_source: false
@@ -14,7 +15,9 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 specificationVersion: '0.23'
+
 accessModel:
   pricing: freemium
   onboarding: self-serve
@@ -25,22 +28,163 @@ accessModel:
   gated_source:
   - onboarding
   label: Freemium · Self-serve signup
-  confidence: medium
+  confidence: high
   source:
   - plans
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
+
 url: https://aws.amazon.com/transcribe/
+
 created: '2024-01-15'
+
 modified: '2026-05-19'
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+  url: https://apievangelist.com
+
+tags:
+- Audio Processing
+- Amazon Web Services
+- Machine Learning
+- Speech Recognition
+- Speech-to-Text
+- Transcription
+tags_raw:
+- Audio Processing
+- AWS
+- Machine Learning
+- Speech Recognition
+- Speech-to-Text
+- Transcription
+
+common:
+- type: Spectral
+  url: rules/amazon-transcribe-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-transcribe-rules.yml
+- type: Spectral
+  url: rules/amazon-transcribe-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-transcribe-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-transcribe-data-model.yml
+- type: ChangeLog
+  url: changelog/amazon-transcribe-changelog.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: ErrorCatalog
+  url: errors/amazon-transcribe-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-transcribe-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-transcribe-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-transcribe-security.txt
+- type: SecurityTxt
+  url: well-known/amazon-transcribe-repost-security.txt
+- type: WellKnown
+  url: well-known/amazon-transcribe-well-known.yml
+- type: Hosts
+  url: hosts/amazon-transcribe-hosts.yml
+- type: IntegrationEdges
+  url: integrations/amazon-transcribe-integration-edges.yml
+- type: Vendors
+  url: vendors/amazon-transcribe-vendors.yml
+- type: Packages
+  url: packages/amazon-transcribe-packages.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: ChangeLog
+  url: https://aws.amazon.com/about-aws/whats-new/2023/11/amazon-transcribe-over-100-languages/
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
+- type: CapabilityMap
+  url: capabilities/amazon-transcribe-capability-edges.yml
+  name: Amazon Transcribe Business Capability Map
+- type: Plans
+  url: plans/amazon-transcribe-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/amazon-transcribe-rate-limits.yml
+- type: FinOps
+  url: finops/amazon-transcribe-finops.yml
+- type: PostmanWorkspace
+  url: https://www.postman.com/kinlaneapi/amazon-transcribe/overview
+- type: AgenticAccess
+  url: agentic-access/amazon-transcribe-agentic-access.yml
+- type: TrustCenter
+  url: security/amazon-transcribe-trust-center.yml
+- type: VulnerabilityDisclosure
+  url: security/amazon-transcribe-vulnerability-disclosure.yml
+- type: DomainSecurity
+  url: security/amazon-transcribe-domain-security.yml
+- type: Authentication
+  url: authentication/amazon-transcribe-authentication.yml
+- type: Portal
+  url: https://aws.amazon.com/
+- type: Website
+  url: https://aws.amazon.com/transcribe/
+- type: Documentation
+  url: https://docs.aws.amazon.com/transcribe/
+- type: TermsOfService
+  url: https://aws.amazon.com/service-terms/
+- type: PrivacyPolicy
+  url: https://aws.amazon.com/privacy/
+- type: Support
+  url: https://aws.amazon.com/premiumsupport/
+- type: Blog
+  url: https://aws.amazon.com/blogs/machine-learning/
+- type: GitHubOrganization
+  url: https://github.com/aws
+- type: Console
+  url: https://console.aws.amazon.com/transcribe/
+- type: Signup
+  url: https://signin.aws.amazon.com/signup?request_type=register
+- type: Login
+  url: https://aws.amazon.com/console/
+- type: StatusPage
+  url: https://health.aws.amazon.com/health/status
+- type: Knowledge Center
+  url: https://repost.aws/knowledge-center
+- type: YouTube
+  url: https://www.youtube.com/user/AmazonWebServices
+- type: StackOverflow
+  url: https://stackoverflow.com/questions/tagged/amazon-transcribe
+- type: Contact
+  url: https://aws.amazon.com/contact-us/
+- type: Features
+  data:
+  - name: Automation
+    description: Automate operational tasks with Amazon Transcribe.
+  - name: API Access
+    description: Programmatic access to Amazon Transcribe resources.
+- type: UseCases
+  data:
+  - name: Cloud Operations
+    description: Use Amazon Transcribe to manage and automate cloud operations.
+- type: Integrations
+  url: https://aws.amazon.com/partners/
+- type: UsageTerms
+  url: terms/amazon-transcribe-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-transcribe-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-transcribe-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-transcribe-ai-preferences.yml
+
 apis:
 - aid: amazon-transcribe:amazon-transcribe-transcription-jobs-api
   name: Amazon Transcribe Transcription Jobs API
-  description: >-
-    The Transcription Jobs API from Amazon Transcribe — 4 operation(s) for transcription jobs.
+  description: The Transcription Jobs API from Amazon Transcribe — 4 operation(s) for transcription jobs.
   humanURL: https://aws.amazon.com/transcribe/
   baseURL: https://transcribe.amazonaws.com
   tags:
@@ -116,9 +260,7 @@ apis:
     url: https://docs.aws.amazon.com/transcribe/latest/dg/security.html
 - aid: amazon-transcribe:amazon-transcribe-call-analytics-category-api
   name: Amazon Transcribe Transcribe Call Analytics Category API
-  description: >-
-    The Transcribe Call Analytics Category API from Amazon Transcribe — 5 operation(s) for transcribe
-    call analytics category.
+  description: The Transcribe Call Analytics Category API from Amazon Transcribe — 5 operation(s) for transcribe call analytics category.
   humanURL: https://aws.amazon.com/transcribe/
   baseURL: https://transcribe.amazonaws.com
   tags:
@@ -126,11 +268,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-transcribe-call-analytics-category-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-create-call-analytics-category-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-update-call-analytics-category-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-call-analytics-categories-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-call-analytics-categories-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-get-call-analytics-category-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-delete-call-analytics-category-request-schema.json
 - aid: amazon-transcribe:amazon-transcribe-call-analytics-job-api
   name: Amazon Transcribe Transcribe Call Analytics Job API
-  description: >-
-    The Transcribe Call Analytics Job API from Amazon Transcribe — 4 operation(s) for transcribe call
-    analytics job.
+  description: The Transcribe Call Analytics Job API from Amazon Transcribe — 4 operation(s) for transcribe call analytics job.
   humanURL: https://aws.amazon.com/transcribe/
   baseURL: https://transcribe.amazonaws.com
   tags:
@@ -138,11 +290,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-transcribe-call-analytics-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-start-call-analytics-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-call-analytics-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-call-analytics-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-get-call-analytics-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-delete-call-analytics-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-get-call-analytics-job-response-schema.json
 - aid: amazon-transcribe:amazon-transcribe-language-model-api
   name: Amazon Transcribe Transcribe Language Model API
-  description: >-
-    The Transcribe Language Model API from Amazon Transcribe — 5 operation(s) for transcribe language
-    model.
+  description: The Transcribe Language Model API from Amazon Transcribe — 5 operation(s) for transcribe language model.
   humanURL: https://aws.amazon.com/transcribe/
   baseURL: https://transcribe.amazonaws.com
   tags:
@@ -150,11 +312,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-transcribe-language-model-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-create-language-model-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-language-models-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-create-language-model-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-update-language-model-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-language-models-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-update-language-model-response-schema.json
 - aid: amazon-transcribe:amazon-transcribe-medical-scribe-job-api
   name: Amazon Transcribe Transcribe Medical Scribe Job API
-  description: >-
-    The Transcribe Medical Scribe Job API from Amazon Transcribe — 4 operation(s) for transcribe medical
-    scribe job.
+  description: The Transcribe Medical Scribe Job API from Amazon Transcribe — 4 operation(s) for transcribe medical scribe job.
   humanURL: https://aws.amazon.com/transcribe/
   baseURL: https://transcribe.amazonaws.com
   tags:
@@ -162,11 +334,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-transcribe-medical-scribe-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-start-medical-scribe-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-medical-scribe-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-medical-scribe-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-get-medical-scribe-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-delete-medical-scribe-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-get-medical-scribe-job-response-schema.json
 - aid: amazon-transcribe:amazon-transcribe-medical-transcription-job-api
   name: Amazon Transcribe Transcribe Medical Transcription Job API
-  description: >-
-    The Transcribe Medical Transcription Job API from Amazon Transcribe — 4 operation(s) for transcribe
-    medical transcription job.
+  description: The Transcribe Medical Transcription Job API from Amazon Transcribe — 4 operation(s) for transcribe medical transcription job.
   humanURL: https://aws.amazon.com/transcribe/
   baseURL: https://transcribe.amazonaws.com
   tags:
@@ -174,11 +356,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-transcribe-medical-transcription-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-start-medical-transcription-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-medical-transcription-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-medical-transcription-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-get-medical-transcription-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-delete-medical-transcription-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-get-medical-transcription-job-response-schema.json
 - aid: amazon-transcribe:amazon-transcribe-medical-vocabulary-api
   name: Amazon Transcribe Transcribe Medical Vocabulary API
-  description: >-
-    The Transcribe Medical Vocabulary API from Amazon Transcribe — 5 operation(s) for transcribe medical
-    vocabulary.
+  description: The Transcribe Medical Vocabulary API from Amazon Transcribe — 5 operation(s) for transcribe medical vocabulary.
   humanURL: https://aws.amazon.com/transcribe/
   baseURL: https://transcribe.amazonaws.com
   tags:
@@ -186,10 +378,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-transcribe-medical-vocabulary-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-create-medical-vocabulary-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-get-medical-vocabulary-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-create-medical-vocabulary-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-update-medical-vocabulary-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-update-medical-vocabulary-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-medical-vocabularies-request-schema.json
 - aid: amazon-transcribe:amazon-transcribe-operations-api
   name: Amazon Transcribe Transcribe Operations API
-  description: >-
-    The Transcribe Operations API from Amazon Transcribe — 3 operation(s) for transcribe operations.
+  description: The Transcribe Operations API from Amazon Transcribe — 3 operation(s) for transcribe operations.
   humanURL: https://aws.amazon.com/transcribe/
   baseURL: https://transcribe.amazonaws.com
   tags:
@@ -197,11 +400,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-transcribe-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-start-stream-transcription-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-start-call-analytics-stream-transcription-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-start-stream-transcription-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-start-medical-stream-transcription-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-start-call-analytics-stream-transcription-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-start-medical-stream-transcription-response-schema.json
 - aid: amazon-transcribe:amazon-transcribe-vocabulary-filter-api
   name: Amazon Transcribe Transcribe Vocabulary Filter API
-  description: >-
-    The Transcribe Vocabulary Filter API from Amazon Transcribe — 5 operation(s) for transcribe vocabulary
-    filter.
+  description: The Transcribe Vocabulary Filter API from Amazon Transcribe — 5 operation(s) for transcribe vocabulary filter.
   humanURL: https://aws.amazon.com/transcribe/
   baseURL: https://transcribe.amazonaws.com
   tags:
@@ -209,105 +422,44 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-transcribe-vocabulary-filter-api-openapi.yml
-common:
-  - type: CapabilityMap
-    url: capabilities/amazon-transcribe-capability-edges.yml
-    name: Amazon Transcribe Business Capability Map
-  - type: Plans
-    url: plans/amazon-transcribe-plans-pricing.yml
-  - type: RateLimits
-    url: rate-limits/amazon-transcribe-rate-limits.yml
-  - type: FinOps
-    url: finops/amazon-transcribe-finops.yml
-  - type: PostmanWorkspace
-    url: https://www.postman.com/kinlaneapi/amazon-transcribe/overview
-  - type: AgenticAccess
-    url: agentic-access/amazon-transcribe-agentic-access.yml
-  - type: TrustCenter
-    url: security/amazon-transcribe-trust-center.yml
-  - type: VulnerabilityDisclosure
-    url: security/amazon-transcribe-vulnerability-disclosure.yml
-  - type: DomainSecurity
-    url: security/amazon-transcribe-domain-security.yml
-  - type: Authentication
-    url: authentication/amazon-transcribe-authentication.yml
-  - type: Portal
-    url: https://aws.amazon.com/
-  - type: Website
-    url: https://aws.amazon.com/transcribe/
-  - type: Documentation
-    url: https://docs.aws.amazon.com/transcribe/
-  - type: TermsOfService
-    url: https://aws.amazon.com/service-terms/
-  - type: PrivacyPolicy
-    url: https://aws.amazon.com/privacy/
-  - type: Support
-    url: https://aws.amazon.com/premiumsupport/
-  - type: Blog
-    url: https://aws.amazon.com/blogs/machine-learning/
-  - type: GitHubOrganization
-    url: https://github.com/aws
-  - type: Console
-    url: https://console.aws.amazon.com/transcribe/
-  - type: Signup
-    url: https://signin.aws.amazon.com/signup?request_type=register
-  - type: Login
-    url: https://aws.amazon.com/console/
-  - type: StatusPage
-    url: https://health.aws.amazon.com/health/status
-  - type: Knowledge Center
-    url: https://repost.aws/knowledge-center
-  - type: YouTube
-    url: https://www.youtube.com/user/AmazonWebServices
-  - type: StackOverflow
-    url: https://stackoverflow.com/questions/tagged/amazon-transcribe
-  - type: Contact
-    url: https://aws.amazon.com/contact-us/
-  - type: SpectralRules
-    url: >-
-      https://raw.githubusercontent.com/api-evangelist/amazon-transcribe/refs/heads/main/rules/amazon-transcribe-spectral-rules.yml
-  - type: Vocabulary
-    url: >-
-      https://raw.githubusercontent.com/api-evangelist/amazon-transcribe/refs/heads/main/vocabulary/amazon-transcribe-vocabulary.yaml
-  - type: Features
-    data:
-      - name: Automation
-        description: Automate operational tasks with Amazon Transcribe.
-      - name: API Access
-        description: Programmatic access to Amazon Transcribe resources.
-  - type: UseCases
-    data:
-      - name: Cloud Operations
-        description: Use Amazon Transcribe to manage and automate cloud operations.
-  - type: Integrations
-    url: https://aws.amazon.com/partners/
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-create-vocabulary-filter-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-get-vocabulary-filter-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-update-vocabulary-filter-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-update-vocabulary-filter-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-create-vocabulary-filter-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-transcribe-list-vocabulary-filters-request-schema.json
+
 integrations:
-  - name: Partner Programs
-  - name: Resources
-  - name: Success Stories
-  - name: Work with an AWS Partner
-  - name: AWS Marketplace
-  - name: AWS Partner Central
-  - name: Partner Paths
-  - name: co-sell with AWS
-maintainers:
-  - FN: Kin Lane
-    email: kin@apievangelist.com
-    url: https://apievangelist.com
-tags:
-  - Audio Processing
-  - Amazon Web Services
-  - Machine Learning
-  - Speech Recognition
-  - Speech-to-Text
-  - Transcription
+- name: Partner Programs
+- name: Resources
+- name: Success Stories
+- name: Work with an AWS Partner
+- name: AWS Marketplace
+- name: AWS Partner Central
+- name: Partner Paths
+- name: co-sell with AWS
+
 tags_raw:
-  - Audio Processing
-  - AWS
-  - Machine Learning
-  - Speech Recognition
-  - Speech-To-Text
-  - Transcription
-  - Machine-Learning
+- Audio Processing
+- AWS
+- Machine Learning
+- Speech Recognition
+- Speech-To-Text
+- Transcription
+- Machine-Learning
+
 x-parent: amazon-web-services
+
 x-relationship: product
+
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 3
+  pass: local-v6

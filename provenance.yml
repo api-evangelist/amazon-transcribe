@@ -5,12 +5,24 @@ artifacts:
   agentic-access/amazon-transcribe-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-transcribe-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-transcribe-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-transcribe-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  changelog/amazon-transcribe-changelog.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-transcribe-transcription-jobs-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-transcribe-transcription-jobs-api
@@ -29,6 +41,21 @@ artifacts:
   collections/amazon-transcribe.postman_collection.json:
     method: derived
     evidence: openapi/amazon-transcribe
+  compliance/amazon-transcribe-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-transcribe-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-transcribe-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-transcribe-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-transcribe-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-transcribe-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -38,6 +65,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-transcribe-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -47,13 +77,157 @@ artifacts:
   json-ld/amazon-transcribe-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-transcribe-create-call-analytics-category-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-create-language-model-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-create-language-model-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-create-medical-vocabulary-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-create-medical-vocabulary-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-create-vocabulary-filter-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-create-vocabulary-filter-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-delete-call-analytics-category-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-delete-call-analytics-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-delete-medical-scribe-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-delete-medical-transcription-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-get-call-analytics-category-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-get-call-analytics-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-get-call-analytics-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-get-medical-scribe-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-get-medical-scribe-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-get-medical-transcription-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-get-medical-transcription-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-get-medical-vocabulary-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-get-vocabulary-filter-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-transcribe-job-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-call-analytics-categories-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-call-analytics-categories-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-call-analytics-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-call-analytics-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-language-models-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-language-models-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-medical-scribe-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-medical-scribe-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-medical-transcription-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-medical-transcription-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-medical-vocabularies-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-list-vocabulary-filters-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-start-call-analytics-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-start-call-analytics-stream-transcription-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-start-call-analytics-stream-transcription-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-start-medical-scribe-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-start-medical-stream-transcription-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-start-medical-stream-transcription-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-start-medical-transcription-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-start-stream-transcription-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-start-stream-transcription-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-transcribe-tag-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-transcribe-transcription-job-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-update-call-analytics-category-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-update-language-model-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-update-language-model-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-update-medical-vocabulary-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-update-medical-vocabulary-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-update-vocabulary-filter-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-transcribe-update-vocabulary-filter-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-structure/amazon-transcribe-job-structure.json:
@@ -68,7 +242,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -137,10 +311,18 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-transcribe-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  llms/amazon-transcribe-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-transcribe-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-transcribe-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-transcribe-call-analytics-category-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -163,14 +345,20 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-transcribe-transcription-jobs-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-transcribe-vocabularies-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-transcribe-vocabulary-filter-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-transcribe-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-transcribe-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-transcribe-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -181,9 +369,12 @@ artifacts:
     method: derived
     evidence: openapi/amazon-transcribe-vocabularies-api
   rate-limits/amazon-transcribe-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-transcribe-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-transcribe-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-transcribe-spectral-rules.yml:
@@ -202,8 +393,34 @@ artifacts:
     method: searched
     evidence: declared in the artifact
   smithy/transcribe-2017-10-26.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/transcribe/service/2017-10-26/transcribe-2017-10-26.json
+      (sha256 7b3a24e20dfe, fetched 2026-11-11T21:16:01+00:00)
+  smithy/transcribe-streaming-2017-10-26.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/transcribe-streaming/service/2017-10-26/transcribe-streaming-2017-10-26.json
+      (sha256 fc5e42b8fb0d, fetched 2026-11-11T21:16:02+00:00)
+  terms/amazon-transcribe-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-transcribe-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-transcribe-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-transcribe-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-transcribe-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-transcribe-repost-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-transcribe-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-transcribe-well-known.yml:
     method: unknown
     evidence: no authorship recorded
